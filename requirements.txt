@@ -1,0 +1,31 @@
+# LLM Dark Pattern & Persuasion Detection Tool
+# Python Dependencies
+
+# Core libraries (some are built-in but listed for documentation)
+# sqlite3 - Built-in Python library for SQLite database
+# json - Built-in Python library for JSON processing
+# datetime - Built-in Python library for date/time operations
+# re - Built-in Python library for regular expressions
+
+# Natural Language Processing
+nltk>=3.8.1  # Natural Language Toolkit for text processing, tokenization, and NLP tasks
+
+# Data Analysis and Processing
+pandas>=2.0.0  # Data manipulation and analysis
+numpy>=1.24.0  # Numerical operations and statistical calculations
+
+# Visualization
+matplotlib>=3.7.0  # Creating charts and visualizations for reports
+
+# Optional: Advanced NLP (for future ML-based detection)
+# scikit-learn>=1.3.0  # Machine learning for pattern classification
+# textblob>=0.17.1  # Simplified text processing and sentiment analysis
+
+# GUI (optional, for desktop application)
+# tkinter - Built-in Python library for GUI (usually included with Python)
+
+# PDF Generation (for report exports)
+# reportlab>=4.0.0  # For generating PDF reports
+
+# HTML Generation (for report exports)
+# jinja2>=3.1.0  # Template engine for HTML reports
